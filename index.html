@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Kinza — Happy Valentine's Day ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="petals-container"></div>
+    <div id="hearts-container"></div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <a href="#hero" class="nav-btn">❤️ Home</a>
+        <a href="#story" class="nav-btn">💕 Our Story</a>
+        <a href="#gallery" class="nav-btn">💗 Gallery</a>
+        <a href="#love-graph" class="nav-btn">📈 My Love</a>
+        <a href="#message" class="nav-btn">💝 Message</a>
+        <a href="thank-you.html" class="nav-btn">🌸 Thank You</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="title">Happy Valentine's Day</h1>
+            <p class="names">Kinza ❤️ Arslan</p>
+            <p class="subtitle">My life changed the day you came in my life</p>
+        </div>
+        <div class="rose-decoration">🌸</div>
+    </header>
+
+    <!-- Love Story Section -->
+    <section class="love-story" id="story">
+        <div class="section-content">
+            <h2>Our Story</h2>
+            <div class="story-text">
+                <p><span class="p-heart">❤️</span> It started with desks side by side at <span class="emphasis">Inovaqo</span>, eating together, inside jokes, and glances that said more than words ever could.</p>
+                <p class="highlight"><span class="p-heart">💕</span> Then came our trip. And everything shifted.</p>
+                <p><span class="p-heart">💗</span> You took my breath away when you proposed. You chose me, Kinza. You chose us. My heart has never been the same since.</p>
+                <p><span class="p-heart">💝</span> When I switched company last month, it hurt. We both felt it—saying goodbye to seeing you every day wasn’t easy. But you’re not just a chapter I left behind. You’re my whole story, and I carry you with me always.</p>
+                <p class="signature">— Forever yours, Arslan ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Graph -->
+    <section class="love-graph-section" id="love-graph">
+        <h2>My Love for meri jan 💕</h2>
+        <p class="graph-subtitle">Growing stronger every single day 💗</p>
+        <div class="love-graph-wrapper">
+            <div class="graph-container">
+                <svg class="love-chart" viewBox="0 0 420 250" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#e63950"/>
+                            <stop offset="50%" stop-color="#f8bbd9"/>
+                            <stop offset="100%" stop-color="#ec407a"/>
+                        </linearGradient>
+                        <linearGradient id="areaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#fce4ec" stop-opacity="0.6"/>
+                            <stop offset="100%" stop-color="#f8bbd9" stop-opacity="0.2"/>
+                        </linearGradient>
+                        <filter id="softGlow">
+                            <feGaussianBlur stdDeviation="2" result="blur"/>
+                            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                        </filter>
+                    </defs>
+                    <!-- Cute background area under the line -->
+                    <path d="M 70 195 L 145 155 L 220 110 L 295 70 L 370 40 L 370 230 L 70 230 Z" fill="url(#areaGradient)"/>
+                    <!-- Grid lines (soft) -->
+                    <line x1="60" y1="30" x2="60" y2="210" stroke="#f8bbd9" stroke-width="1.5" stroke-dasharray="4 4"/>
+                    <line x1="60" y1="210" x2="390" y2="210" stroke="#f8bbd9" stroke-width="1.5"/>
+                    <!-- Y-axis labels with hearts -->
+                    <text x="25" y="35" font-size="15" fill="#b91c3c" font-weight="bold">∞ ❤️</text>
+                    <text x="28" y="120" font-size="11" fill="#c62828">50% 💕</text>
+                    <text x="32" y="215" font-size="11" fill="#880e4f">0% 💗</text>
+                    <!-- X-axis labels -->
+                    <text x="85" y="232" font-size="11" fill="#880e4f">Day 1</text>
+                    <text x="158" y="232" font-size="11" fill="#880e4f">30</text>
+                    <text x="238" y="232" font-size="11" fill="#880e4f">60</text>
+                    <text x="318" y="232" font-size="11" fill="#880e4f">90</text>
+                    <text x="355" y="232" font-size="11" fill="#b91c3c" font-weight="bold">Today 💝</text>
+                    <!-- Cute rising love line -->
+                    <polyline points="70,195 145,155 220,110 295,70 370,40" fill="none" stroke="url(#lineGradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Heart markers at each point -->
+                    <text x="70" y="205" font-size="18">❤️</text>
+                    <text x="145" y="165" font-size="18">💕</text>
+                    <text x="220" y="120" font-size="18">💗</text>
+                    <text x="295" y="80" font-size="18">💝</text>
+                    <text x="370" y="48" font-size="20">💖</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery" id="gallery">
+        <h2>Our Moments Together</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/hands-together.png" alt="Our hands together">
+                <span class="caption">Together, always</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/rose.png" alt="A rose for you">
+                <span class="caption">A rose for my love</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/hands-with-roses.png" alt="Holding roses together">
+                <span class="caption">Our flowers, our love</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/celebration1.png" alt="Celebrating together">
+                <span class="caption">Celebrating us</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/celebration2.png" alt="Birthday celebration">
+                <span class="caption">Happy moments</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/bouquet.png" alt="Kinza's beautiful bouquet">
+                <span class="caption">Your gift to me today 💕</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to Thank You Page -->
+    <section class="bouquet-thanks">
+        <div class="thanks-teaser">
+            <p class="teaser-text">Kinza surprised me with the most beautiful bouquet today 💐</p>
+            <a href="thank-you.html" class="thanks-link">Open my thank you to her →</a>
+        </div>
+    </section>
+
+    <!-- Animated Love Video 2 -->
+    <section class="animated-video love-video-2">
+        <div class="video-content">
+            <span class="big-heart">❤️</span>
+            <p class="animated-phrase">I love you, janeman</p>
+            <p class="animated-sub">More than words can say</p>
+        </div>
+    </section>
+
+    <!-- Animated Love Video 3 -->
+    <section class="animated-video love-video-3">
+        <div class="video-content">
+            <p class="animated-quote">"Distance is just a test of how far love can travel."</p>
+            <p class="animated-quote-sub">— And ours goes everywhere with us</p>
+        </div>
+    </section>
+
+    <!-- Valentine Message -->
+    <section class="valentine-message" id="message">
+        <div class="message-card">
+            <div class="message-decoration">💕</div>
+            <h2>To My Dearest Kinza</h2>
+            <p><span class="p-heart">❤️</span> Thank you for choosing me. Thank you for loving me. Thank you for making every day brighter.</p>
+            <p><span class="p-heart">💗</span> I love you more with each passing moment. Happy Valentine's Day, my love. ❤️</p>
+            <p class="from">— your Arslan 💝</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p style="color: white; font-size: 1.2rem;">Made with love for you</p>
+        <p class="heartbeat" style="color: white; font-size: 1.5rem;">♥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
